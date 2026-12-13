@@ -1,0 +1,20 @@
+From: Security Alert <security-alert@paypa1.invalid>
+To: user@example.com
+Subject: URGENT! Your Account Will Be Suspended Today!
+
+Dear Customer,
+
+We have detected unusual activity in your account.
+
+Your account will be permanently suspended within 24 hours unless you verify your identity immediately.
+
+Click the link below to restore your account:
+
+http://paypa1-account-verify.invalid/login
+
+Failure to complete verification will result in permanent account suspension.
+
+Please provide your username, password and other account details to complete the verification process.
+
+Thank you,
+Account Security Team
